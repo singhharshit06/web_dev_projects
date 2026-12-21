@@ -1,0 +1,25 @@
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #fff7ef; color: #23213a; line-height: 1.7; }
+nav { position: sticky; top: 0; z-index: 1; background: #23213a; padding: 12px; text-align: center; }
+nav a { display: inline-block; color: #fff; text-decoration: none; margin: 0 12px; }
+nav a:hover { color: #ffb400; }
+
+header { display: flex; flex-wrap: wrap-reverse; align-items: center; justify-content: center; gap: 50px; padding: 60px 20px; background: #ffb400; }
+header > div { max-width: 430px; }
+h1 { font-size: 2.8rem; line-height: 1.15; margin: 10px 0; }
+header img { width: 240px; height: 300px; object-fit: cover; object-position: top; border-radius: 120px 120px 20px 20px; border: 6px solid #23213a; box-shadow: 16px 16px 0 #ff5d5d; }
+.badge, .edu span { display: inline-block; margin: 0; padding: 3px 14px; border-radius: 20px; background: #23213a; color: #fff; font-size: 0.85rem; }
+button { padding: 12px 28px; border: 2px solid #23213a; border-radius: 8px; background: #fff; font-weight: bold; cursor: pointer; box-shadow: 4px 4px 0 #23213a; }
+button:active { transform: translate(4px, 4px); box-shadow: none; }
+
+section { max-width: 700px; margin: 35px auto; padding: 25px; background: #fff; border: 2px solid #23213a; border-radius: 14px; box-shadow: 8px 8px 0 #23213a; width: calc(100% - 40px); box-sizing: border-box; scroll-margin-top: 90px; }
+section:nth-of-type(even) { box-shadow: 8px 8px 0 #ff5d5d; }
+h2 { margin-top: 0; border-left: 8px solid #ffb400; padding-left: 12px; }
+.edu { border-left: 3px dashed #ff5d5d; padding-left: 20px; }
+h3 { margin: 12px 0 0; color: #c92f4b; }
+ul { list-style: none; padding: 0; }
+li { display: inline-block; margin: 5px; padding: 6px 18px; background: #23213a; color: #fff; border-radius: 6px; }
+li:hover { background: #c92f4b; }
+a { color: #c92f4b; }
+nav a { color: #fff; }
+@media (max-width: 600px) { header { text-align: center; } h1 { font-size: 2.1rem; } }
