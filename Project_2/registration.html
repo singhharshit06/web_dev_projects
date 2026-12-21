@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+</head>
+<body>
+
+  <h1>Student Registration Form</h1>
+
+  <form>
+    <p>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" value="Harshit Kumar Singh" required>
+    </p>
+    <p>
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" value="harshit.kumar.singh@rungta.org" required>
+    </p>
+    <p>
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" value="9183285812" pattern="[0-9]{10}" required>
+    </p>
+    <p>
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" value="2008-07-06" required>
+    </p>
+    <p>
+      Gender:
+      <input type="radio" id="male" name="gender" value="male" required>
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+      <input type="radio" id="other" name="gender" value="other">
+      <label for="other">Other</label>
+    </p>
+    <p>
+      <label for="course">Course:</label>
+      <select id="course" name="course">
+        <option value="cse-core" selected>CSE Core</option>
+        <option value="cse-aiml">CSE (AI &amp; ML)</option>
+        <option value="it">Information Technology</option>
+        <option value="ece">Electronics and Communication</option>
+      </select>
+    </p>
+    <p><button type="submit">Submit</button></p>
+  </form>
+
+  <h2>Student Details</h2>
+  <table border="1" cellpadding="8" cellspacing="0">
+    <tr><th>Name</th><th>Roll Number</th><th>Course</th></tr>
+    <tr><td>Durgesh Kumar Jha</td><td>RU-26-00601</td><td>CSE Core</td></tr>
+    <tr><td>Krish Kumar</td><td>RU-26-00602</td><td>CSE Core</td></tr>
+    <tr><td>Himanshu Kumar</td><td>RU-26-00603</td><td>CSE Core</td></tr>
+  </table>
+
+</body>
+</html>
